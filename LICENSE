@@ -1,0 +1,55 @@
+LICENČNÍ PODMÍNKY APLIKACE „NÁVRH ŽB A OCELOVÝCH PRVKŮ“
+
+Copyright © 2026 Tomáš Basl. Všechna práva vyhrazena.
+
+1. Autor a ochrana
+   Autorem aplikace „Návrh ŽB a ocelových prvků“ (dále „aplikace“) je Tomáš Basl.
+   Aplikace, tj. zdrojový i výsledný kód, jeho struktura, uživatelské rozhraní,
+   obrázky, texty a uspořádání databází, je autorským dílem chráněným zákonem
+   č. 121/2000 Sb., autorský zákon. Autorské právo vzniká vytvořením díla
+   a nevyžaduje žádnou registraci.
+
+2. Co smíte bez dalšího svolení
+   a) bezplatně používat aplikaci v internetovém prohlížeči na adrese, na které
+      ji autor zveřejnil, pro osobní, studijní i pracovní výpočty;
+   b) kopírovat, tisknout a sdílet protokoly a výsledky vlastních výpočtů;
+   c) odkazovat na aplikaci a doporučovat ji dalším.
+
+3. Co bez předchozího písemného svolení autora nesmíte
+   a) kopírovat, upravovat, překládat nebo jinak zpracovávat zdrojový kód
+      aplikace nebo jeho části a používat je v jiném díle;
+   b) zveřejňovat aplikaci nebo její upravenou verzi na jiné adrese, v jiné
+      aplikaci nebo pod jiným jménem;
+   c) aplikaci nebo její části prodávat, pronajímat či jinak poskytovat za úplatu;
+   d) odstraňovat nebo měnit údaje o autorovi a tyto licenční podmínky.
+   Zákonné výjimky a omezení autorského práva (zejména § 66 autorského zákona)
+   tím nejsou dotčeny.
+
+4. Zdrojový kód na GitHubu
+   Zveřejnění zdrojového kódu v repozitáři na GitHubu není udělením licence
+   k jeho dalšímu užití. Uživatelé GitHubu mají pouze práva, která plynou
+   z podmínek služby GitHub (zobrazit repozitář a vytvořit fork v rámci GitHubu).
+
+5. Vyloučení odpovědnosti
+   Aplikace je studijní pomůcka poskytovaná zdarma a „tak, jak je“, bez záruky
+   správnosti, úplnosti a vhodnosti pro konkrétní účel. Výsledky nenahrazují
+   projektovou dokumentaci ani posouzení autorizovanou osobou; uživatel je musí
+   sám ověřit podle platných norem. Autor neodpovídá za škodu vzniklou užitím
+   aplikace nebo jejích výsledků, a to v rozsahu, v jakém to právní předpisy
+   dovolují.
+
+6. Zdroje a reference
+   Výpočetní metody, vzorce a součinitele vycházejí z platných norem (ČSN EN)
+   a z odborné a studijní literatury, zejména ze skript a cvičebních příkladů
+   ČVUT v Praze; konkrétní podklady jsou uvedeny u jednotlivých modulů
+   a v patičce aplikace. Výchozí vstupní hodnoty odpovídají uvedeným cvičebním
+   příkladům a slouží k ověření a ilustraci výpočtu.
+   Aplikace neobsahuje texty norem; odkazy na články a tabulky norem slouží
+   pouze k orientaci a nenahrazují normu samotnou. Práva k uvedeným normám
+   a publikacím náleží jejich autorům a vydavatelům a tyto licenční podmínky
+   se na ně nevztahují. Výše uvedené autorské právo se týká vlastního
+   zpracování aplikace, nikoli převzatých metod, vzorců a údajů.
+
+7. Závěrečná ustanovení
+   Tyto podmínky se řídí právním řádem České republiky. Autor může podmínky
+   kdykoli změnit; platí verze zveřejněná u aplikace.
